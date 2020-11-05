@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">V-Torch</string>
+
+    <string name="tv_text_title_ShakeThreshold">Shake Threshold</string>
+    <string name="button_text_Save">Save</string>
+    <string name="button_text_Settings">Settings</string>
+    <string name="tv_text_heading_Settings">App Settings</string>
+    <string name="tv_text_explaination_st">How hard to shake to switch flashlight on?</string>
+    <string name="iv_contentDisc">Gif Image to show shake motion</string>
+    <string name="switch_on_text">Switch On</string>
+    <string name="switch_off_text">Switch Off</string>
+    <string name="rate_this_app">Rate this App</string>
+    <string name="share_this_app">Share this App</string>
+    <string name="settings">Settings</string>
+    <string name="exit">Exit</string>
+
+</resources>

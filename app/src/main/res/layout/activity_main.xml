@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/rl_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".MainActivity">
+
+    <RelativeLayout
+        android:id="@+id/rl_battery"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_below="@+id/tv_battery_percentage"
+        >
+    <ProgressBar
+        android:id="@+id/progressBar_full"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="@dimen/margin70"
+        android:layout_height="@dimen/margin70"
+        android:layout_marginLeft="@dimen/margin12"
+        android:layout_marginRight="@dimen/margin12"
+        android:layout_marginTop="@dimen/margin8"
+        android:indeterminate="false"
+        android:max="100"
+        android:progressDrawable="@drawable/circular_progress_bar2" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="@dimen/margin70"
+        android:layout_height="@dimen/margin70"
+        android:layout_marginLeft="@dimen/margin12"
+        android:layout_marginRight="@dimen/margin12"
+        android:layout_marginTop="@dimen/margin8"
+        android:indeterminate="false"
+        android:max="100"
+        android:progressDrawable="@drawable/circular_progress_bar" />
+
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/tv_battery_percentage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:gravity="center"
+        android:textColor="@color/colorColorBattery"
+        android:textSize="@dimen/text_16" />
+
+    <ImageView
+        android:id="@+id/iv_power_on"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:src="@drawable/power_on" />
+
+    <ImageView
+        android:id="@+id/iv_power_off"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:src="@drawable/power_off"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/ll_torch_mode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/iv_power_on"
+        android:layout_marginTop="@dimen/margin30"
+        android:layout_marginBottom="@dimen/margin30"
+        android:orientation="horizontal">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_flashlight_off"
+                android:layout_width="@dimen/margin70"
+                android:layout_height="wrap_content"
+                android:src="@drawable/flashlight_off"
+                />
+
+            <ImageView
+                android:id="@+id/iv_flashlight_on"
+                android:layout_width="@dimen/margin70"
+                android:layout_height="wrap_content"
+                android:src="@drawable/flashlight_on" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iv_screen_mode_on"
+                android:layout_width="@dimen/margin70"
+                android:layout_height="wrap_content"
+                android:src="@drawable/screen_mode_on" />
+
+            <ImageView
+                android:id="@+id/iv_screen_mode_off"
+                android:layout_width="@dimen/margin70"
+                android:layout_height="wrap_content"
+                android:src="@drawable/screen_mode_off" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_settings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/colorBlack"
+        android:text="@string/button_text_Settings"
+        android:textAllCaps="false"
+        android:textColor="@color/colorWhite" />
+
+</RelativeLayout>

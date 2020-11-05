@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SettingsActivity"
+    android:background="@color/colorSettingsBg"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_text_heading_Settings"
+        android:textColor="@color/colorBlack"
+        android:textAlignment="center"
+        android:textSize="@dimen/text_25" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_text_title_ShakeThreshold"
+        android:gravity="center"
+        android:textColor="@color/colorBlack"
+        android:layout_marginTop="@dimen/margin10"
+        android:textSize="@dimen/text_20"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_text_explaination_st"
+        android:textSize="@dimen/text_16"
+        android:layout_marginTop="@dimen/margin5"
+        android:textColor="@color/colorBlack"
+        android:gravity="center"
+        />
+
+    <SeekBar
+        android:id="@+id/skbThreshold"
+        android:layout_width="match_parent"
+        style="@style/Base.Widget.AppCompat.SeekBar"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/margin10"
+        />
+
+    <TextView
+        android:id="@+id/tvThresholdValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:layout_marginEnd="@dimen/margin15"
+        android:textColor="@color/colorBlack"
+        android:layout_marginTop="@dimen/margin10"
+        android:textSize="@dimen/text_18" />
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        >
+
+        <ImageView
+            android:id="@+id/ivShakeGif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/iv_contentDisc" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:background="@color/colorBlack"
+            android:onClick="saveSettings"
+            android:text="@string/button_text_Save"
+            android:textColor="@color/colorWhite" />
+
+    </RelativeLayout>
+
+</LinearLayout>
